@@ -1,4 +1,4 @@
-# Pulse ❤️‍🩹
+# MedCareSnap ❤️‍🩹
 
 **Real-Time AR CPR Guidance on Snap Spectacles**
 
